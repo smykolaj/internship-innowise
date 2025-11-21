@@ -1,0 +1,61 @@
+
+body {
+    margin: 0;
+    font-family: "Mulish", sans-serif;
+}
+
+.top-nav {
+    position: relative;
+    margin-left: 30px;
+    margin-top: 34px;
+    display: flex;
+    align-items: center; /*Vertically centers ALL children inside the nav. */
+    justify-content: left;
+    background: #fff;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Mulish, sans-serif;
+}
+
+.layout {
+    display: flex;
+    gap: 32px;
+    padding: 24px 40px 40px;
+}
+
+.left-column {
+    max-width: 1920px;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 600px) {
+    .channel-card {
+        display: none;
+    }
+}
+
+
+
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+    }
+
+    .next-sidebar {
+        width: 100%;
+    }
+
+    .next-card {
+        grid-template-columns: 160px 1fr;
+    }
+
+}

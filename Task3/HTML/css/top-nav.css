@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+
+.top-nav .menu-logo {
+  display: flex;
+  /*we want:
+
+ icon and logo in a row
+
+ aligned vertically */
+  align-items: center; /* Centers the YouTube logo vertically with the menu icon.*/
+  gap: 28px; /* */
+}
+
+.top-nav .menu-logo .material-symbols-rounded {
+  font-size: 28px; /* */
+}
+
+.top-nav .logo {
+  height: 30px; /* */
+}
+
+.top-nav .search-bar {
+  flex: 1;
+  /* Makes the search bar expand to fill the available space between logo and right icons.
+
+ This is the ONLY way to:
+
+ make the search bar dynamic
+
+ fill empty space
+
+ keep right icons stuck to the right*/
+  max-width: 830px; /* */
+  height: 44px; /* */
+
+  margin: 0 40px; /* */
+  display: flex; /*Makes input and search icon align horizontally  */
+  align-items: center; /*Makes input and search icon align vertically. */
+
+  background: #EBEBEB; /* */
+  border-radius: 20px; /* */
+  padding: 0 12px; /* */
+}
+
+.top-nav .search-bar input {
+  flex: 1; /*Input expands to fill the search bar interior. */
+  border: none; /*Removes standard input border. */
+  outline: none; /* Removes focus outline.*/
+  background: transparent; /*Makes input background invisible (so you see the search bar style instead).*/
+  font-size: 16px; /* */
+}
+
+.top-nav .search-bar .material-symbols-rounded {
+  font-size: 22px; /* */
+}
+
+.top-nav .video-apps-nots-icon {
+  margin-left: auto;
+  /*“Take ALL remaining free horizontal space and put it on the left side of this element.”
+
+ That pushes the element as far right as possible.
+
+ This works ONLY inside flexbox (or grid). */
+  display: flex; /*Makes input and search icon align horizontally  */
+  align-items: center; /*Makes input and search icon align vertically. */
+  margin-right: 70px; /* */
+  gap: 15px;
+  /* Pixel spacing between icons.
+ Relative (e.g., 1vw) would create absurdly large gaps on wide screens.*/
+}
+
+.top-nav .video-apps-nots-icon .material-symbols-rounded {
+  font-size: 28px; /* */
+}
+
+.top-nav .video-apps-nots-icon img {
+  width: 40px; /* */
+  height: 40px; /* */
+  border-radius: 50%; /* */
+}
+
+.top-nav .video-apps-nots-icon .notification-wrapper {
+  position: relative; /*added this so children could align to it*/
+  display: flex;
+  align-items: center;
+}
+
+.top-nav .video-apps-nots-icon .notification-icon {
+  position: absolute; /* Position badge relative to .notification-wrapper */
+  top: -25%;
+  right: -25%;
+
+  background-color: red; /* Red background */
+  color: white; /* White text */
+  font-size: 11px; /* Smaller font for the number */
+
+  border-radius: 50%;   /* Make it a circle */
+
+
+  width: 16px;
+  height: 16px;
+  line-height: 16px; /* Center text vertically */
+  text-align: center; /* Center text horizontally */
+
+  /* Ensure it sits on top of the bell icon */
+  z-index: 10;
+}
+
+@media (max-width: 600px) {
+
+  .top-nav .menu-logo {
+    flex:1;
+  }
+  /* Hide menu icon */
+  .top-nav .menu-logo .material-symbols-rounded {
+    display: none;
+  }
+
+  .top-nav .search-bar #search-bar {
+    display: none; /* Hide full search bar */
+  }
+
+  .top-nav .search-bar {
+    flex:0;
+    max-width: none;      /* ignore desktop max-width */
+    width: auto;          /* shrink to content (the icon) */
+    margin-left: auto;
+    margin-right: auto;
+    background: white;
+  }
+
+  .top-nav .video-apps-nots-icon .material-symbols-rounded,
+  .top-nav .video-apps-nots-icon .notification-wrapper {
+    display: none;
+  }
+
+
+
+  .top-nav .video-apps-nots-icon {
+    margin-right: 10px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+  }
+}

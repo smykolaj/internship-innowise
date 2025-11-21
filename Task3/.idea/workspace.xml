@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="cc8cadaf-5c70-4803-8ab1-ef2877a8bebc" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/HTML/channel.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/css/aside.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/css/bottom-nav.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/css/channel-main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/css/main.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/css/style.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/css/top-nav.css" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/.gitkeep" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/04f0413514772ff5209cf8ebd96d5689eadfdf4d.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/0d6a7986203d1247bf97c8efb6258b31cf102862.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/0e796ccf04569de03f252ac05cc6634f5bc4fb0a.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/1b4ee8dc89ffe7754bf05c036c0012ad1e127ab9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/1cd45973ad6b8190e781b0386f3f2a9fc16938a9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/201e12a406474313a7f0daa111af21b7852dec0d.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/232d52cdb78a993773226c60604d508c4f7775f9.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/27f631e6fb4b95b7e6060e1969c140d358b7a11d.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/2f59e8821cc6e0b8e432980436f6b9ffd9f43edc.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/303a2b27419acbf7ee7091c962d40b3e59c7ccf5.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/307d19f350a37a6bce5c47cf299177517df3bf2d.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/375913d4d4777b41f846b92e8b62a3f092c66e22.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/3ab633896e82556349b531acaf58a16e05e0f008.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/5a56876cc218038327e0c57d8f18a735ffc79409.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/637f9aa2d8dcce40a372840ff1b877a421742ef0.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/654ebba99ee83411bf655e0f2dbf84b703887aaa.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/67e72b3d4a2b5ebc6f45b79805c3e1befbd82229.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/878b4c98e740db766301dd653ad3feddcd4f1fa7.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/95a65373dbf7a16f622a33e17d214769821c186f.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/99e5ccccfba67e6fe4a672e8a9ef7674e3b729bd.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/a677a41f027410390877dbe19c213b2e6ee60b75.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/a9dcc6bdc2bd4355c20129db78b4dc434e9d1999.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/ac45eaa0ecf6be99162e3f9b10cb59cd9ed50115.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/ae2af7f5cedf22333000aefa9f0a518d48f49dd2.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/c5a613c6ea6145aff772cb813da4f0c26b87864c.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/c702619c30ad21ef2ca096210f670f488dcf0a56.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/c78751899ac396a87edb8f65cc433f6840af61de.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/cfac8250a639a326942b38963e456b7cfa1a6064.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/d4c17ff918583bf15a6bdc083bcee64acc58ed55.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/e97396ae3066385462574d299b094803cd8e651a.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/eb2fd0ec1c40f673fb956c7013f64192bed723ad.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/efab15124b8d491e7d8d6e73459da70a147410aa.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/f763528a1c3b64f7deef1ab39c70ab3ac758e735.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/yt-cropped.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/img/yt.svg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/HTML/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yt-react/src/components/NextSidebar.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yt-react/src/components/NextVideoCard.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yt-react/src/components/TopNav.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yt-react/src/components/VideoInfo.jsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/yt-react/src/components/VideoPlayer.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yt-react/src/App.css" beforeDir="false" afterPath="$PROJECT_DIR$/yt-react/src/App.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yt-react/src/App.jsx" beforeDir="false" afterPath="$PROJECT_DIR$/yt-react/src/App.jsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/yt-react/src/index.css" beforeDir="false" afterPath="$PROJECT_DIR$/yt-react/src/index.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="task3-responsive-layout" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "smykolaj"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:smykolaj/internship-innowise.git",
+    "accountId": "bd06fde3-a319-4f25-ac41-57b55163cbcd"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 1
+}]]></component>
+  <component name="ProjectId" id="35mkmbHxMeKKGve86xshjDuQep5" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "task3-responsive-layout",
+    "last_opened_file_path": "/Users/smykolaj/Innowise/Task3",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "configurable.group.appearance",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-WS-243.26053.12" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="cc8cadaf-5c70-4803-8ab1-ef2877a8bebc" name="Changes" comment="" />
+      <created>1763722793737</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763722793737</updated>
+      <workItem from="1763722794801" duration="1204000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
