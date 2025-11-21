@@ -1,0 +1,53 @@
+
+.channel-card {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding-top: 16px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.channel-card .pfp {
+    aspect-ratio: 1/1;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: #f2a13b;
+    object-fit: cover;
+}
+
+.channel-text h3 {
+    margin: 0 0 4px;
+}
+
+.publish-info {
+    margin: 0 0 8px;
+    color: #909090;
+    font-size: 13px;
+}
+
+.channel-desc {
+    margin: 0 0 8px;
+    font-size: 13px;
+    color: #444;
+}
+
+.show-more {
+    border: none;
+    background: none;
+    color:darkgrey;
+    font-size: 13px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.subscribe-btn {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 999px;
+    text-wrap: nowrap;
+    background: #ff0000;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}

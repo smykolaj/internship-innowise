@@ -1,0 +1,42 @@
+
+.next-sidebar {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+.next-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.next-header h2 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.autoplay {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #909090;
+}
+
+.toggle {
+    width: 34px;
+    height: 18px;
+    border-radius: 999px;
+    background: #1a73e8;
+    padding: 2px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.toggle-knob {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: white;
+}

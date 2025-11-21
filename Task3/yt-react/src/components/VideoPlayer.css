@@ -1,0 +1,80 @@
+.player-surface {
+    position: relative;
+    height: auto;
+    width: 100%;
+    overflow: hidden;
+}
+.video img{
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16/9;
+    border-radius: 18px;
+    overflow: hidden;
+    object-fit: cover;
+}
+
+.time {
+    min-width: 40px;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 5px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 30%;
+    height: 100%;
+    background: #ff0000;
+}
+
+
+.player-controls {
+    overflow: hidden;
+
+    position: absolute;
+   bottom: 0;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    color: white;
+    font-size: 12px;
+}
+
+.player-controls div {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 12px;
+}
+.controls span:nth-child(5) {
+    margin-left: auto;
+}
+.controls {
+    margin-top:5px;
+
+}
+
+.volume-bar {
+    width: 10%;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.3);
+    overflow: hidden;
+}
+
+.volume-fill {
+    width: 30%;
+    height: 100%;
+    background: white;
+
+}
