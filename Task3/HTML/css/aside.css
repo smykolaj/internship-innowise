@@ -1,0 +1,83 @@
+
+/* Generic list reset */
+aside .menu-section ul,
+aside .subscriptions ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+aside .menu-section{
+  margin: 0;
+}
+aside .subscriptions{
+  margin: 0;
+}
+  /* Main menu items */
+aside .menu-section li {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 29px;
+  color: darkgrey;
+}
+
+aside .menu-section:first-child li:first-child .material-symbols-rounded {
+  color: red;
+}
+aside .menu-section:first-child li:nth-child(3) {
+  margin-bottom: 60px;
+}
+
+aside .menu-section:first-child li:first-child {
+  color: red;
+}
+
+aside .menu-section li .material-symbols-rounded {
+  font-size: 22px;
+  color: darkgrey;
+}
+
+/* Subscriptions block */
+aside .subscriptions {
+}
+
+aside .subscriptions h3 {
+  font-size: 18px;
+  color: black;
+  font-weight: 700;
+  padding-bottom: 23px;
+  margin-top: 30px;
+}
+
+aside .subscriptions li {
+  display: flex;
+  align-items: center;
+  color: darkgrey;
+  gap: 12px;
+
+  padding-bottom: 19px;
+  font-size: 14px;
+  border-radius: 10px;
+}
+aside .subscriptions li:last-child {
+  padding-bottom: 0;
+}
+
+aside .subscriptions li img {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+
+/* Settings item at the bottom uses same look as main menu */
+aside .menu-section:last-of-type li {
+  margin-top: 90px;
+}
+@media (max-width: 600px) {
+  aside  {
+    display: none;
+  }
+}

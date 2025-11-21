@@ -1,0 +1,56 @@
+
+body {
+  margin: 0;
+  font-family: "Mulish", sans-serif;
+}
+
+.top-nav {
+  position: relative;
+  margin-left: 30px;
+margin-top: 34px;
+  display: flex;
+  /*Turns the navbar into a flex container → child elements align in a row by default.
+
+  Why flex?
+  Because we want:
+
+  row layout
+
+  space controlled automatically
+
+  easy alignment
+
+  responsiveness
+
+  margin-left: auto trick for pushing last block to right
+
+  Grid or block layouts would be more complex. */
+  align-items: center; /*Vertically centers ALL children inside the nav. */
+  justify-content: left;
+  /*Controls horizontal distribution of items inside the flex container.
+    start = pack items at the left
+
+ center = center them
+
+ space-between = push left and right apart*/
+
+  background: #fff; /* */
+}
+aside {
+  float: left;
+  width: 220px;
+  height: 100%;
+  margin-top: 58px;
+  margin-left: 0px;
+  padding-left: 30px;
+  margin-right: 30px;
+  overflow-y: auto;
+}
+
+
+main {
+
+  padding-top: 58px;   /* top = space for fixed nav */
+  min-height: 100vh;
+  box-sizing: border-box;
+}
