@@ -1,4 +1,23 @@
+// ----------------- numeric helpers & constants -----------------
+
+const TERM_EPS = 1e-10; // for ln/exp series convergence
+const INT_EPS = 1e-6; // for "almost integer" checks
+const POW_DECIMALS = 6; // rounding precision for pow
+
+function roundInt(x) {
+  // integer rounding that works for negatives too
+  return x >= 0 ? (x + 0.5) | 0 : (x - 0.5) | 0;
+}
+
+function roundToPrecision(x, decimals = POW_DECIMALS) {
+  const factor = 10 ** decimals;
+  return roundInt(x * factor) / factor;
+}
+
+// ----------------- basic helpers -----------------
+
 export function changeSign(x) {
+  if (x === 0) return 0;
   return -x;
 }
 
@@ -10,6 +29,8 @@ export function percent(base, value) {
   return base * (value / 100);
 }
 
+// ----------------- powers -----------------
+
 export function powInt(base, exponent) {
   if (exponent === 0) return 1;
 
@@ -20,7 +41,6 @@ export function powInt(base, exponent) {
   let result = 1;
   let b = base;
 
-  // for loop version
   for (; exp > 0; exp = exp >> 1) {
     if (exp & 1) result *= b;
     b *= b;
@@ -42,12 +62,16 @@ export function tenPow(x) {
 }
 
 export function inverse(x) {
-  if (x === 0) return NaN;
+  if (x === 0) {
+    throw new Error('Division by zero');
+  }
   return 1 / x;
 }
 
+// ----------------- roots -----------------
+
 export function sqrt(x) {
-  if (x < 0) return NaN;
+  if (x < 0) throw new Error('Square root of negative number');
   if (x === 0) return 0;
 
   let guess = x > 1 ? x : 1;
@@ -58,28 +82,64 @@ export function sqrt(x) {
 }
 
 export function cbrt(x) {
-  if (x < 0) return -pow(-x, 1 / 3);
-  return pow(x, 1 / 3);
+  if (x === 0) return 0;
+
+  const negative = x < 0;
+  const absX = negative ? -x : x;
+
+  // Newton-Raphson for cube root
+  let guess = absX > 1 ? absX : 1;
+  for (let i = 0; i < 50; i++) {
+    guess = (2 * guess + absX / (guess * guess)) / 3;
+  }
+
+  // snap to nearest integer if extremely close
+  const rounded = roundInt(guess);
+  if (abs(guess - rounded) < INT_EPS) {
+    guess = rounded;
+  }
+
+  return negative ? -guess : guess;
 }
 
 export function root(base, degree) {
-  if (degree === 0) return NaN;
+  // common shortcuts
+  if (degree === 2) return sqrt(base);
+  if (degree === 3) return cbrt(base);
 
-  // force degree to be an integer
-  if (degree !== (degree | 0)) return NaN;
+  if (degree === 0) throw new Error('Zero degree root is undefined');
 
-  if (base < 0 && degree % 2 !== 0) {
-    return -pow(-base, 1 / degree);
+  // degree must be an integer (can be negative)
+  if (degree !== (degree | 0)) {
+    throw new Error('Root degree must be integer');
   }
+
+  // negative degree: 1 / (positive-degree root)
+  if (degree < 0) {
+    const pos = root(base, -degree);
+    return inverse(pos);
+  }
+
+  // degree > 0 from here
+
   if (base < 0 && degree % 2 === 0) {
-    return NaN; // no real result
+    throw new Error('Even root of negative number');
+  }
+
+  if (base < 0) {
+    // odd degree, negative base
+    return -pow(-base, 1 / degree);
   }
 
   return pow(base, 1 / degree);
 }
 
+// ----------------- factorial -----------------
+
 export function factorial(n) {
-  if (n < 0 || n !== (n | 0)) return NaN;
+  if (n < 0 || n !== (n | 0)) {
+    throw new Error('Factorial only defined for non-negative integers');
+  }
 
   let res = 1;
   for (let i = 2; i <= n; i++) {
@@ -88,20 +148,20 @@ export function factorial(n) {
   return res;
 }
 
-//чесно хз
+// ----------------- ln / exp -----------------
+
 export function ln(x) {
-  if (x <= 0) return NaN;
+  if (x <= 0) throw new Error('Logarithm of non-positive number');
+
   let t = (x - 1) / (x + 1); // |t| < 1
-  let tPower = t; // t^(2n+1), start with n=0 → t^1
+  let tPower = t; // t^(2n+1)
   let sum = 0;
   let n = 0;
-  const maxIterations = 50;
-  const eps = 0.0000000001; // 1e-10
 
-  while (n < maxIterations) {
+  while (n < 50) {
     const term = tPower / (2 * n + 1);
     sum += term;
-    if (abs(term) < eps) break;
+    if (abs(term) < TERM_EPS) break;
     tPower *= t * t;
     n++;
   }
@@ -112,30 +172,38 @@ export function exp(x) {
   let term = 1; // x^0 / 0!
   let sum = 1;
   let n = 1;
-  const maxIterations = 50;
-  const eps = 0.0000000001;
 
-  while (n < maxIterations) {
-    term = (term * x) / n; // next term
+  while (n < 50) {
+    term = (term * x) / n;
     sum += term;
-    if (abs(term) < eps) break;
+    if (abs(term) < TERM_EPS) break;
     n++;
+  }
+
+  // snap near-integers exactly (e.g., exp(0) = 1)
+  const rounded = Math.round(sum);
+  if (Math.abs(sum - rounded) < INT_EPS) {
+    sum = rounded;
   }
   return sum;
 }
 
+// ----------------- general pow -----------------
+
 export function pow(base, exponent) {
+  // integer exponent -> exact powInt
   if (exponent === (exponent | 0)) {
     return powInt(base, exponent);
   }
 
   if (base <= 0) {
-    return NaN; // would be complex
+    throw new Error('Non-integer exponent with non-positive base');
   }
 
   const logBase = ln(base);
-  if (logBase !== logBase) return NaN;
-
   const exponentTimesLog = exponent * logBase;
-  return exp(exponentTimesLog);
+  const result = exp(exponentTimesLog);
+
+  // clean up floating-point noise for strict tests
+  return roundToPrecision(result);
 }

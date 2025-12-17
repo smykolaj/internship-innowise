@@ -5,14 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="217705c5-dfa2-4c5b-9bf9-3eee45f2956d" name="Changes" comment="react page done">
-      <change afterPath="$PROJECT_DIR$/.idea/prettier.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calc/.babelrc" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calc/src/core/math/advancedMath.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calc/src/core/math/basicMath.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calc/src/styles/main.css" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/calc/tests/basicMath.test.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/calc/tests/advancedMath.test.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/calc/src/core/math/advancedMath.js" beforeDir="false" afterPath="$PROJECT_DIR$/calc/src/core/math/advancedMath.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
