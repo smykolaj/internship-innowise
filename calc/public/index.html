@@ -6,9 +6,66 @@
 </head>
 <body>
 <div id="app">
-    <h1>Custom Calculator</h1>
-    <div id="display">0</div>
-    <!-- buttons will go here later -->
+    <div id="calculator">
+        <div id="display">0</div>
+
+        <!-- buttons -->
+        <div id="buttons-wrap">
+            <div id="panel">
+                <button data-type="memory" data-op="MC">mc</button>
+                <button data-type="memory" data-op="MR">mr</button>
+                <button data-type="memory" data-op="M_PLUS">m+</button>
+                <button data-type="memory" data-op="M_MINUS">m−</button>
+
+                <button data-type="clear" data-mode="entry">ce</button>
+                <button data-type="backspace">⌫</button>
+
+                <button data-type="unary-op" data-op="SQUARE">x²</button>
+                <button data-type="unary-op" data-op="CUBE">x³</button>
+                <button data-type="binary-op" data-op="POW">xʸ</button>
+                <button data-type="unary-op" data-op="TEN_POW">10ˣ</button>
+
+                <button data-type="unary-op" data-op="INVERSE">1/x</button>
+                <button data-type="unary-op" data-op="SQRT">√x</button>
+                <button data-type="unary-op" data-op="CBRT">³√x</button>
+                <button data-type="binary-op" data-op="ROOT">ʸ√x</button>
+
+                <button data-type="unary-op" data-op="FACTORIAL">x!</button>
+
+                <!-- keep panel grid tidy -->
+                <div class="spacer"></div>
+                <div class="spacer"></div>
+                <div class="spacer"></div>
+            </div>
+
+            <div id="keypad">
+                <button data-type="clear" data-mode="all">ac</button>
+                <button data-type="unary-op" data-op="SIGN">±</button>
+                <button data-type="binary-op" data-op="PERCENT">%</button>
+                <button data-type="binary-op" data-op="DIV">÷</button>
+
+                <button data-type="digit" data-value="7">7</button>
+                <button data-type="digit" data-value="8">8</button>
+                <button data-type="digit" data-value="9">9</button>
+                <button data-type="binary-op" data-op="MUL">×</button>
+
+                <button data-type="digit" data-value="4">4</button>
+                <button data-type="digit" data-value="5">5</button>
+                <button data-type="digit" data-value="6">6</button>
+                <button data-type="binary-op" data-op="SUB">−</button>
+
+                <button data-type="digit" data-value="1">1</button>
+                <button data-type="digit" data-value="2">2</button>
+                <button data-type="digit" data-value="3">3</button>
+                <button data-type="binary-op" data-op="ADD">+</button>
+
+                <button class="span-2" data-type="digit" data-value="0">0</button>
+                <button data-type="decimal">.</button>
+                <button data-type="equals">=</button>
+            </div>
+        </div>
+    </div>
 </div>
 </body>
+
 </html>
