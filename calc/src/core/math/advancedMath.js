@@ -120,6 +120,10 @@ export function root(base, degree) {
     return inverse(pos);
   }
 
+  if (base === 0) {
+    return 0;
+  }
+
   // degree > 0 from here
 
   if (base < 0 && degree % 2 === 0) {
