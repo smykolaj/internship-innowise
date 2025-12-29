@@ -33,8 +33,17 @@ describe('CalculatorState', () => {
     expect(state.rightOperand).toBeNull();
     expect(state.pendingOperator).toBeNull();
     expect(state.isEnteringNewNumber).toBe(true);
-    expect(state.memoryValue).toBe(0);
+    expect(state.memoryValue).toBe(42);
     expect(state.isError).toBe(false);
+  });
+
+  test('memory survives resetAll calls', () => {
+    const state = new CalculatorState();
+
+    state.memoryValue = 7;
+    state.resetAll();
+
+    expect(state.memoryValue).toBe(7);
   });
 
   // ---------- resetEntry ----------

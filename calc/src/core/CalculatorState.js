@@ -1,5 +1,6 @@
 export default class CalculatorState {
   constructor() {
+    this.memoryValue = 0;
     this.resetAll();
   }
 
@@ -9,7 +10,6 @@ export default class CalculatorState {
     this.rightOperand = null;
     this.pendingOperator = null;
     this.isEnteringNewNumber = true;
-    this.memoryValue = 0;
     this.isError = false;
   }
 

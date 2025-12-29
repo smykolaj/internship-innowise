@@ -197,7 +197,7 @@ describe('CalculatorEngine', () => {
       expect(state.displayValue).toBe('0');
       expect(state.leftOperand).toBeNull();
       expect(state.pendingOperator).toBeNull();
-      expect(state.memoryValue).toBe(0);
+      expect(state.memoryValue).toBe(50);
       expect(state.isError).toBe(false);
       expect(state.isEnteringNewNumber).toBe(true);
     });
